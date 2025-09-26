@@ -1,0 +1,46 @@
+{% extends "parent/base.html" %}
+{% block title %}posts list{% endblock %}
+{% block content %}
+
+<h1>Posts list:</h1>
+    <h3>دسته بندی ها</h3>
+        <div>
+            <a href="{% url 'blog:post_list_category' 'تکنولوژی' %}">تکنولوژی</a>
+        </div>
+        <div>
+            <a href="{% url 'blog:post_list_category' 'هوش مصنوعی' %}">هوش مصنوعی</a>
+        </div>
+        <div>
+            <a href="{% url 'blog:post_list_category' 'زبان برنامه نویسی' %}">زبان برنامه نویسی</a>
+        </div>
+        <div>
+            <a href="{% url 'blog:post_list_category' 'سایر' %}">سایر</a>
+        </div>
+<ol style="--length: {{ posts | length }}" role="list">
+    {% if category %}
+        {% for post in posts %}
+            <li style="--i: {{ forloop.counter }}">
+                <h3>
+                    <a href="{{ post.get_absolute_url }}">{{ post.title }}</a>
+                </h3>
+                <p>{{ post.description | truncatewords:3 }}</p>
+                <img width="200px" height="100px" src="{{ post.images.first.image_file.url }}" alt="{{ post.images.first.title }}">
+                <p> نویسنده: <a href="{% url 'blog:account' post.author.id %}">{{ post.author.username }}</a></p>
+            </li>
+        {% endfor %}
+    {% else %}
+        {% for post in posts %}
+            <li style="--i: {{ forloop.counter }}">
+                <h3>
+                    <a href="{{ post.get_absolute_url }}">{{ post.title }}</a>
+                </h3>
+                <p>{{ post.description | truncatewords:3 }}</p>
+                <img width="200px" height="100px" src="{{ post.images.first.image_file.url }}" alt="{{ post.images.first.title }}">
+                <p> نویسنده: <a href="{% url 'blog:account' post.author.id %}">{{ post.author.username }}</a></p>
+            </li>
+        {% endfor %}
+    {% endif %}
+</ol>
+{#    {% include "partials/pagination.html" with page=page_obj %}#}
+    {% include "partials/pagination.html" with page=posts %}
+{% endblock %}

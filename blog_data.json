@@ -1,0 +1,519 @@
+[
+{
+    "model": "admin.logentry",
+    "pk": 1,
+    "fields": {
+        "action_time": "2025-07-21T08:12:28.541Z",
+        "user": 1,
+        "content_type": 3,
+        "object_id": "2",
+        "object_repr": "kiyarad",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 2,
+    "fields": {
+        "action_time": "2025-07-21T08:13:04.191Z",
+        "user": 1,
+        "content_type": 3,
+        "object_id": "2",
+        "object_repr": "kiyarad",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"First name\", \"Last name\", \"Email address\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 3,
+    "fields": {
+        "action_time": "2025-07-21T08:13:07.077Z",
+        "user": 1,
+        "content_type": 3,
+        "object_id": "2",
+        "object_repr": "kiyarad",
+        "action_flag": 2,
+        "change_message": "[]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 4,
+    "fields": {
+        "action_time": "2025-07-21T08:13:55.596Z",
+        "user": 1,
+        "content_type": 5,
+        "object_id": "1",
+        "object_repr": "Javascript",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 5,
+    "fields": {
+        "action_time": "2025-07-21T08:14:20.197Z",
+        "user": 1,
+        "content_type": 5,
+        "object_id": "2",
+        "object_repr": "python",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 6,
+    "fields": {
+        "action_time": "2025-07-21T08:22:40.537Z",
+        "user": 1,
+        "content_type": 5,
+        "object_id": "2",
+        "object_repr": "python",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"Status\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 7,
+    "fields": {
+        "action_time": "2025-07-22T12:25:18.368Z",
+        "user": 1,
+        "content_type": 3,
+        "object_id": "3",
+        "object_repr": "mahla",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 8,
+    "fields": {
+        "action_time": "2025-07-22T12:25:54.310Z",
+        "user": 1,
+        "content_type": 5,
+        "object_id": "3",
+        "object_repr": "photography",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 9,
+    "fields": {
+        "action_time": "2025-07-22T12:25:59.749Z",
+        "user": 1,
+        "content_type": 5,
+        "object_id": "1",
+        "object_repr": "Javascript",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"Status\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 10,
+    "fields": {
+        "action_time": "2025-07-22T12:36:07.920Z",
+        "user": 1,
+        "content_type": 5,
+        "object_id": "1",
+        "object_repr": "Javascript",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 11,
+    "fields": {
+        "action_time": "2025-07-22T12:51:02.777Z",
+        "user": 1,
+        "content_type": 5,
+        "object_id": "1",
+        "object_repr": "Javascript",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 12,
+    "fields": {
+        "action_time": "2025-07-23T12:00:41.170Z",
+        "user": 1,
+        "content_type": 5,
+        "object_id": "1",
+        "object_repr": "Javascript",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"\\u062a\\u0627\\u0631\\u06cc\\u062e \\u0627\\u0646\\u062a\\u0634\\u0627\\u0631\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 13,
+    "fields": {
+        "action_time": "2025-07-26T13:08:41.812Z",
+        "user": 1,
+        "content_type": 8,
+        "object_id": "1",
+        "object_repr": "",
+        "action_flag": 3,
+        "change_message": ""
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 14,
+    "fields": {
+        "action_time": "2025-07-28T19:18:53.381Z",
+        "user": 1,
+        "content_type": 9,
+        "object_id": "1",
+        "object_repr": "نگار: Javascript",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"\\u0648\\u0636\\u0639\\u06cc\\u062a\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 15,
+    "fields": {
+        "action_time": "2025-07-30T14:30:14.679Z",
+        "user": 1,
+        "content_type": 5,
+        "object_id": "1",
+        "object_repr": "Javascript",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"\\u0632\\u0645\\u0627\\u0646 \\u0645\\u0637\\u0627\\u0644\\u0639\\u0647\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 16,
+    "fields": {
+        "action_time": "2025-07-30T14:30:21.553Z",
+        "user": 1,
+        "content_type": 5,
+        "object_id": "3",
+        "object_repr": "photography",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"\\u0632\\u0645\\u0627\\u0646 \\u0645\\u0637\\u0627\\u0644\\u0639\\u0647\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 17,
+    "fields": {
+        "action_time": "2025-07-30T14:30:35.890Z",
+        "user": 1,
+        "content_type": 5,
+        "object_id": "2",
+        "object_repr": "python",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"\\u0632\\u0645\\u0627\\u0646 \\u0645\\u0637\\u0627\\u0644\\u0639\\u0647\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 18,
+    "fields": {
+        "action_time": "2025-07-30T14:55:55.232Z",
+        "user": 1,
+        "content_type": 9,
+        "object_id": "3",
+        "object_repr": "کیاراد: python",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 19,
+    "fields": {
+        "action_time": "2025-07-30T15:09:36.952Z",
+        "user": 1,
+        "content_type": 5,
+        "object_id": "1",
+        "object_repr": "Javascript",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"\\u062a\\u0648\\u0636\\u06cc\\u062c\\u0627\\u062a\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 20,
+    "fields": {
+        "action_time": "2025-07-30T15:11:44.017Z",
+        "user": 1,
+        "content_type": 5,
+        "object_id": "1",
+        "object_repr": "Javascript",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"\\u062a\\u0648\\u0636\\u06cc\\u062c\\u0627\\u062a\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 21,
+    "fields": {
+        "action_time": "2025-07-31T12:03:46.785Z",
+        "user": 1,
+        "content_type": 3,
+        "object_id": "4",
+        "object_repr": "mahin",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 22,
+    "fields": {
+        "action_time": "2025-07-31T12:04:15.466Z",
+        "user": 1,
+        "content_type": 3,
+        "object_id": "4",
+        "object_repr": "mahin",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"First name\", \"Last name\", \"Email address\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 23,
+    "fields": {
+        "action_time": "2025-07-31T12:12:18.333Z",
+        "user": 1,
+        "content_type": 5,
+        "object_id": "5",
+        "object_repr": "node.js",
+        "action_flag": 3,
+        "change_message": ""
+    }
+},
+{
+    "model": "auth.user",
+    "pk": 1,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$gAblXgGCkBYrUTVxHUiGc9$R/kVaGLithZ91cNoSTOAvIRYXNlCiWd7Inza8uz+h54=",
+        "last_login": "2025-08-02T20:08:04.525Z",
+        "is_superuser": true,
+        "username": "negar",
+        "first_name": "",
+        "last_name": "",
+        "email": "",
+        "is_staff": true,
+        "is_active": true,
+        "date_joined": "2025-07-21T08:10:20.260Z",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "auth.user",
+    "pk": 2,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$haJJyfT8vp7mvFcyhzdtJM$ZU9DEojaWBFYzy52Ni+ggjzxcmrMW/xM2o9VUpVKiCI=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "kiyarad",
+        "first_name": "kiyarad",
+        "last_name": "sabahi",
+        "email": "kiyaradsabahi@gmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-07-21T08:12:28Z",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "auth.user",
+    "pk": 3,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$TtncnH6eTbz826EHO1HwpE$Os46VnVBfLx1A06yUkQmJYkHnlc5D2nmPF+noQNH0dw=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "mahla",
+        "first_name": "",
+        "last_name": "",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-07-22T12:25:18.011Z",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "auth.user",
+    "pk": 4,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$v5xVmM3Z1wfd8bJiROkQXw$n/kX0QOHabLX50HTcPlTaZ/53MzJBDE8B8f4UwppIlE=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "mahin",
+        "first_name": "mahin",
+        "last_name": "zarei",
+        "email": "mahin1384@gmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-07-31T12:03:46Z",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "5t431p3y7pbrjsbzogawqeq0f51p7kkc",
+    "fields": {
+        "session_data": ".eJxVjEsOwiAYhO_C2pBqKVCX7nsG8r-QqoGktCvj3aVJF7qZTOabmbcKsK0pbFWWMLO6qrM6_WYI9JS8A35AvhdNJa_LjHqv6INWPRWW1-3o_h0kqKmte0RLPnbR9TYaNG5shq33ZD1GO1I0RIPxXZMGWQSHCwtYAAeIoj5f73M44Q:1uiIWS:1G1R26DdPoE7fx1cLIsV56EiE0kcW1kDVD96uEgMLfo",
+        "expire_date": "2025-08-16T20:08:04.527Z"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "lrio09vmyz2xibt6p6a2nguxfla2m4g6",
+    "fields": {
+        "session_data": ".eJxVjEsOwiAYhO_C2pBqKVCX7nsG8r-QqoGktCvj3aVJF7qZTOabmbcKsK0pbFWWMLO6qrM6_WYI9JS8A35AvhdNJa_LjHqv6INWPRWW1-3o_h0kqKmte0RLPnbR9TYaNG5shq33ZD1GO1I0RIPxXZMGWQSHCwtYAAeIoj5f73M44Q:1udlc9:R6vF98O3cb5i2lG-xIoUymSEAVQzty_g0jQsmjStPQU",
+        "expire_date": "2025-08-04T08:11:13.897Z"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "zxj891hn01cn6cpnavhuvtxiqu4yhf0m",
+    "fields": {
+        "session_data": ".eJxVjEsOwiAYhO_C2pBqKVCX7nsG8r-QqoGktCvj3aVJF7qZTOabmbcKsK0pbFWWMLO6qrM6_WYI9JS8A35AvhdNJa_LjHqv6INWPRWW1-3o_h0kqKmte0RLPnbR9TYaNG5shq33ZD1GO1I0RIPxXZMGWQSHCwtYAAeIoj5f73M44Q:1uiCnw:ZIwQ70Tr5vSxZn_j5B2aoASRR-ZfVFMMjGtVWgxpUHM",
+        "expire_date": "2025-08-16T14:01:44.915Z"
+    }
+},
+{
+    "model": "blog.post",
+    "pk": 1,
+    "fields": {
+        "author": 1,
+        "title": "Javascript",
+        "description": "# Heading level 1\r\nI really like using Markdown.  \r\nI just love **bold text**.  \r\nItalicized text is the *cat's meow*.  \r\n1. First item  \r\n2. Second item  \r\n3. Third item  \r\n4. Fourth item",
+        "slug": "javascript",
+        "publish": "2025-07-23T15:30:37+03:30",
+        "created": "2025-07-21T11:43:55.595+03:30",
+        "updated": "2025-07-30T18:41:44.013+03:30",
+        "status": "PB",
+        "reading_time": 20
+    }
+},
+{
+    "model": "blog.post",
+    "pk": 2,
+    "fields": {
+        "author": 2,
+        "title": "python",
+        "description": "python is cool",
+        "slug": "python",
+        "publish": "2025-07-21T11:44:02+03:30",
+        "created": "2025-07-21T11:44:20.196+03:30",
+        "updated": "2025-07-30T18:00:35.889+03:30",
+        "status": "PB",
+        "reading_time": 15
+    }
+},
+{
+    "model": "blog.post",
+    "pk": 3,
+    "fields": {
+        "author": 3,
+        "title": "photography",
+        "description": "i love taking pictures",
+        "slug": "photography",
+        "publish": "2025-07-22T15:55:23+03:30",
+        "created": "2025-07-22T15:55:54.309+03:30",
+        "updated": "2025-07-30T18:00:21.551+03:30",
+        "status": "PB",
+        "reading_time": 10
+    }
+},
+{
+    "model": "blog.post",
+    "pk": 4,
+    "fields": {
+        "author": 1,
+        "title": "Camera",
+        "description": "دوربین من با قابلیت های فلان عالیه",
+        "slug": "camera",
+        "publish": "2025-07-31T12:02:15.691Z",
+        "created": "2025-07-31T15:32:15.697+03:30",
+        "updated": "2025-07-31T15:32:15.710+03:30",
+        "status": "DF",
+        "reading_time": 10
+    }
+},
+{
+    "model": "blog.post",
+    "pk": 6,
+    "fields": {
+        "author": 4,
+        "title": "node.js",
+        "description": "test",
+        "slug": "node_js",
+        "publish": "2025-07-31T12:12:45.368Z",
+        "created": "2025-07-31T15:42:45.370+03:30",
+        "updated": "2025-07-31T15:42:45.371+03:30",
+        "status": "DF",
+        "reading_time": 30
+    }
+},
+{
+    "model": "blog.ticket",
+    "pk": 2,
+    "fields": {
+        "message": "test",
+        "name": "نگار",
+        "email": "negar.heidari1384@gmail.com",
+        "phone": "09964103099",
+        "subject": "پیشنهاد"
+    }
+},
+{
+    "model": "blog.comment",
+    "pk": 1,
+    "fields": {
+        "post": 1,
+        "name": "نگار",
+        "body": "جاوااسکریپت زبان خیلی خوبی است",
+        "created": "2025-07-28T22:47:34.516+03:30",
+        "updated": "2025-07-28T22:48:53.379+03:30",
+        "active": true
+    }
+},
+{
+    "model": "blog.comment",
+    "pk": 2,
+    "fields": {
+        "post": 1,
+        "name": "نگار",
+        "body": "test",
+        "created": "2025-07-28T22:58:33.484+03:30",
+        "updated": "2025-07-28T22:58:33.484+03:30",
+        "active": false
+    }
+},
+{
+    "model": "blog.comment",
+    "pk": 3,
+    "fields": {
+        "post": 2,
+        "name": "کیاراد",
+        "body": "پایتون عالیه",
+        "created": "2025-07-30T18:25:55.227+03:30",
+        "updated": "2025-07-30T18:25:55.227+03:30",
+        "active": true
+    }
+}
+]

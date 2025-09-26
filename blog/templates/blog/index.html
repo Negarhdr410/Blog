@@ -1,0 +1,36 @@
+{% extends "parent/base.html" %}
+{% load blog_tags %}
+{% block title %}index{% endblock %}
+{% block content %}
+
+    <h2>آمار</h2>
+    <p>تعداد پست: {% total_posts %}</p>
+    <p>تعداد کامنت:{% total_comments %}</p>
+    <p>زمان آخرین پست:{% last_post_date %}</p>
+    <p>بیشترین زمان مطالعه: {% most_reading_time %}</p>
+    <p>کمترین زمان مطالعه: {% min_reading_time %}</p>
+    <p>فعال ترین کاربر: {% most_active_user %}</p>
+
+    {% latest_posts 2 %}
+
+    <h2>محبوب ترین پست ها</h2>
+    {% most_popular_posts 1 as pop_posts %}
+    {% for post in pop_posts %}
+        <br>
+        <a href="{{ post.get_absolute_url }}">{{ post.title }}: with {{ post.comments_count }} comment</a>
+    {% endfor %}
+    <br>
+    <br>
+    {% if post %}
+        <div style="border: black solid 2px; width: 15%; text-align: center">
+            <h2>{{ post.title }}</h2>
+            <img width="80%" height="200px" src="{{ post.images.first.image_file.url }}" alt="{{ img.title }}">
+            <p>{{ post.description|truncatewords:30 | censor_words }}</p>
+            <a href="{{ post.get_absolute_url }}">ادامه مطلب</a>
+            {% else %}
+            <p>فعلا هیچ پستی وجود نداره.</p>
+        </div>
+    {% endif %}
+
+
+{% endblock %}

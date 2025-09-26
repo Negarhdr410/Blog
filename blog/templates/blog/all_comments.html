@@ -1,0 +1,31 @@
+{% extends "parent/base.html" %}
+{% block title %}My Comments{% endblock %}
+{% block content %}
+<h1>کامنت‌های پست‌های من</h1>
+
+{% if posts %}
+  <ul>
+    {% for post in posts %}
+      <li>
+        <h2><a href="{{ post.get_absolute_url }}">{{ post.title }}</a></h2>
+        {% if post.comments.all %}
+          <ul>
+            {% for comment in post.comments.all %}
+              <li>
+                <strong>{{ comment.name }}:</strong>
+                {{ comment.body }}
+                  <br>
+                <small>({{ comment.created|date:"Y-m-d H:i" }})</small>
+              </li>
+            {% endfor %}
+          </ul>
+        {% else %}
+          <p>هیچ کامنتی برای این پست ثبت نشده.</p>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+{% else %}
+  <p>شما هیچ پستی ندارید.</p>
+{% endif %}
+{% endblock %}

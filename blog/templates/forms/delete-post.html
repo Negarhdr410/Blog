@@ -1,0 +1,12 @@
+{% extends "parent/base.html" %}
+{% load jformat %}
+{% block title %}Post Delete{% endblock %}
+{% block content %}
+    <h2> مطمئن هستید؟({{ post.title }}) آیا از حذف پست </h2>
+    <a href="{% url "blog:profile" %}">بازگشت یه صفحه پروفایل</a>
+    <br>
+    <form method="post">
+        {% csrf_token %}
+        <input type="submit" value="حذف">
+    </form>
+{% endblock %}

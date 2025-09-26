@@ -1,0 +1,42 @@
+{% extends "parent/base.html" %}
+{% load static %}
+{% block title %}اکانت {{ author.username }}{% endblock %}
+
+{% block content %}
+<h1> {{ author.username }}  اکانت </h1>
+
+<h2>اطلاعات پروفایل</h2>
+<ul>
+    {% if author.account.photo %}
+        <li><strong>عکس پروفایل:</strong><img src="{{ author.account.photo.url }}" alt="avatar" style="border-radius: 100%; width: 80px"></li>
+    {% else %}
+        <li><strong>عکس پروفایل:</strong><img src="{% static 'images/avatar/avatar.jpg' %}" alt="avatar" style="border-radius: 100%; width: 80px"></li>
+    {% endif %}
+    <li><strong>نام کاربری:</strong> {{ author.username }}</li>
+    <li><strong>ایمیل:</strong> {{ author.email }}</li>
+    <li><strong>تاریخ تولد:</strong> {{ author.account.date_of_birth }}</li>
+    <li><strong>شغل:</strong> {{ author.account.job }}</li>
+    <li><strong>بایو:</strong> {{ author.account.bio }}</li>
+</ul>
+
+<hr>
+
+<h2>پست‌های این کاربر</h2>
+{% with posts=author.user_posts.all %}
+    {% if posts %}
+        <ul>
+            {% for post in posts %}
+                <li style="--i: {{ forloop.counter }}">
+                <h3>
+                    <a href="{{ post.get_absolute_url }}">{{ post.title }}</a>
+                </h3>
+                <p>{{ post.description | truncatewords:3 }}</p>
+                <img width="200px" height="100px" src="{{ post.images.first.image_file.url }}" alt="{{ post.images.first.title }}">
+            </li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>هیچ پستی توسط این کاربر ثبت نشده است.</p>
+    {% endif %}
+{% endwith %}
+{% endblock %}

@@ -1,0 +1,16 @@
+<form method="get" action="{% url 'blog:post_search' %}">
+    <input type="text" name="query" required placeholder="کلمه موردنظر را وارد کنید">
+    <input type="submit" value="جستجو">
+</form>
+
+<p><a href="{% url 'blog:profile' %}">پروفایل</a></p>
+<br>
+{% if request.user.is_authenticated %}
+    <div>
+        <a style="border: 2px solid black; border-radius: 5px; background-color: #b7dcff; color: black; padding: 5px" href="{% url "blog:account" request.user.id%}">
+            {{ request.user.first_name | default:request.user.username }}</a>
+    </div>
+    {% else %}
+        <a style="border: 2px solid black; border-radius: 5px; background-color: #b7dcff; color: black; padding: 5px" href="{% url 'blog:login' %}">ورود</a>
+        <a style="border: 2px solid black; border-radius: 5px; background-color: #b7dcff; color: black; padding: 5px" href="{% url 'blog:register' %}">ثیت نام</a>
+{% endif %}
